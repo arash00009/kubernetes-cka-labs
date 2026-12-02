@@ -1,0 +1,8 @@
+*.db
+*.key
+*.crt
+*.csr
+kubeconfig*
+!**/evidence/*.txt
+.DS_Store
+tools/__pycache__/

@@ -1,0 +1,130 @@
+[
+ {
+  "n": "01",
+  "lvl": 1,
+  "slug": "pods-and-workloads",
+  "title": "Pods, ReplicaSets and Deployments",
+  "dom": "Workloads & Scheduling (15 %)",
+  "mins": 45
+ },
+ {
+  "n": "02",
+  "lvl": 1,
+  "slug": "namespaces-and-services",
+  "title": "Namespaces and Services",
+  "dom": "Services & Networking (20 %)",
+  "mins": 40
+ },
+ {
+  "n": "03",
+  "lvl": 1,
+  "slug": "scheduling",
+  "title": "Labels, taints, tolerations and node affinity",
+  "dom": "Workloads & Scheduling (15 %)",
+  "mins": 50
+ },
+ {
+  "n": "04",
+  "lvl": 1,
+  "slug": "resources-daemonsets-static-pods",
+  "title": "Resources, DaemonSets, static pods and PriorityClasses",
+  "dom": "Workloads & Scheduling (15 %)",
+  "mins": 50
+ },
+ {
+  "n": "05",
+  "lvl": 1,
+  "slug": "logging-and-monitoring",
+  "title": "Logging and monitoring",
+  "dom": "Troubleshooting (30 %)",
+  "mins": 30
+ },
+ {
+  "n": "06",
+  "lvl": 2,
+  "slug": "config-secrets-rollouts",
+  "title": "ConfigMaps, Secrets, commands and rolling updates",
+  "dom": "Workloads & Scheduling (15 %)",
+  "mins": 50
+ },
+ {
+  "n": "07",
+  "lvl": 2,
+  "slug": "multi-container-autoscaling",
+  "title": "Multi-container pods, init containers and autoscaling",
+  "dom": "Workloads & Scheduling (15 %)",
+  "mins": 45
+ },
+ {
+  "n": "08",
+  "lvl": 2,
+  "slug": "rbac-serviceaccounts",
+  "title": "RBAC, ServiceAccounts and users",
+  "dom": "Cluster Architecture (25 %)",
+  "mins": 50
+ },
+ {
+  "n": "09",
+  "lvl": 2,
+  "slug": "security-context-network-policy",
+  "title": "Security contexts and NetworkPolicies",
+  "dom": "Services & Networking (20 %)",
+  "mins": 50
+ },
+ {
+  "n": "10",
+  "lvl": 2,
+  "slug": "storage",
+  "title": "PersistentVolumes, claims and StorageClasses",
+  "dom": "Storage (10 %)",
+  "mins": 45
+ },
+ {
+  "n": "11",
+  "lvl": 2,
+  "slug": "ingress-and-gateway-api",
+  "title": "Ingress and Gateway API",
+  "dom": "Services & Networking (20 %)",
+  "mins": 60
+ },
+ {
+  "n": "12",
+  "lvl": 2,
+  "slug": "helm-and-kustomize",
+  "title": "Helm and Kustomize",
+  "dom": "Cluster Architecture (25 %)",
+  "mins": 45
+ },
+ {
+  "n": "13",
+  "lvl": 3,
+  "slug": "cluster-maintenance",
+  "title": "Node maintenance: drain, cordon and PodDisruptionBudgets",
+  "dom": "Cluster Architecture (25 %)",
+  "mins": 40
+ },
+ {
+  "n": "14",
+  "lvl": 3,
+  "slug": "etcd-backup-restore",
+  "title": "etcd backup and restore",
+  "dom": "Cluster Architecture (25 %)",
+  "mins": 60
+ },
+ {
+  "n": "15",
+  "lvl": 3,
+  "slug": "kubeadm-install-upgrade",
+  "title": "Install and upgrade a cluster with kubeadm",
+  "dom": "Cluster Architecture (25 %)",
+  "mins": 180
+ },
+ {
+  "n": "16",
+  "lvl": 3,
+  "slug": "troubleshooting",
+  "title": "Troubleshooting: break and fix",
+  "dom": "Troubleshooting (30 %)",
+  "mins": 90
+ }
+]

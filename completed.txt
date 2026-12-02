@@ -1,0 +1,2 @@
+# Labs CI rebuilds and verifies on every push. Add a lab number here only when it is done:
+# my solution is committed in manifests/ or solve.sh and `make verify` passes locally.
