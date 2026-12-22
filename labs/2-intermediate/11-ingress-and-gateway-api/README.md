@@ -23,7 +23,7 @@ make lab L=11        # build the starting state
 make verify L=11     # automatic checks against the live cluster
 ```
 
-My solution lives in [`manifests/`](manifests/) (declarative) and [`solve.sh`](solve.sh) (imperative steps), so
+My solution will live in [`manifests/`](manifests/) (declarative) and `solve.sh` (imperative steps), so
 `make solve L=11` rebuilds it from scratch. Evidence (command output, screenshots) is in [`evidence/`](evidence/).
 
 ## How I solved it

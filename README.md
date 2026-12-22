@@ -1,13 +1,13 @@
 # Kubernetes CKA Labs
 
 Hands-on Kubernetes administration labs, from beginner to advanced, built while preparing for the
-**Certified Kubernetes Administrator (CKA)** exam (Kubernetes v1.34). Every lab is something I solved myself
-on a real cluster, and every solution can be rebuilt and checked automatically.
+**Certified Kubernetes Administrator (CKA)** exam (Kubernetes v1.34). The lab environment and the automatic
+checks are in place, and I add my own solution to each lab as I finish it. **Done so far: 0 of 17.**
 
 [![CI](../../actions/workflows/ci.yml/badge.svg)](../../actions/workflows/ci.yml)
 
 > **Honest scope.** These are training labs on a local three-node [kind](https://kind.sigs.k8s.io/) cluster,
-> plus one lab on real VMs (kubeadm). They show that I can do the tasks, not that I have run them in production.
+> plus one lab on real VMs (kubeadm). A finished lab shows that I can do the task, not that I have run it in production.
 > A lab only counts as done when it is marked ✅ below. Those labs are listed in [`completed.txt`](completed.txt)
 > and CI rebuilds and verifies them on every push.
 
@@ -87,5 +87,5 @@ Docker, [kind](https://kind.sigs.k8s.io/), kubectl, Helm and `make`. Lab 15 need
 
 ## License
 
-MIT. Scenarios and checks are my own, written from the
+MIT. Scenarios and checks were drafted with an AI assistant (Claude) from the
 [CKA curriculum](https://github.com/cncf/curriculum) and the [Kubernetes documentation](https://kubernetes.io/docs/).
