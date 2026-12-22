@@ -67,7 +67,7 @@ Status: ✅ done and verified by CI · 🚧 in progress · ⏳ planned
 Larger projects where I use the same skills together:
 
 - [Terraform-k8s-platform](https://github.com/arash00009/Terraform-k8s-platform): kind clusters provisioned with Terraform modules, HCP Terraform remote state, dev/prod environments and FluxCD.
-- [Flux-observability-platform](https://github.com/arash00009/Flux-observability-platform): a GitOps observability stack (Prometheus, Alertmanager, Loki, Tempo, Grafana, Traefik) reconciled by FluxCD. Thesis project, Cloudist AB 2026.
+- GitOps observability platform (private, shown on request): a GitOps observability stack (Prometheus, Alertmanager, Loki, Tempo, Grafana, Traefik) reconciled by FluxCD. Thesis project, Cloudist AB 2026.
 - [polaris-ai-platform](https://github.com/arash00009/polaris-ai-platform) and [polaris-gitops](https://github.com/arash00009/polaris-gitops): a local platform for delivering and observing AI services, deployed with Argo CD.
 
 ## Repository layout
